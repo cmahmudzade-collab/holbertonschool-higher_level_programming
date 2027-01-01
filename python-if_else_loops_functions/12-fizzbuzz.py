@@ -11,4 +11,4 @@ def fizzbuzz():
                 if i % 5 == 0:
                     print("Buzz", end=" ")
                 else:
-                    print(i)
+                    print(i, end=" ")
